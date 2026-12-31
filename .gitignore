@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+# Mail and files live outside this folder (~/LocalMail). These lines are a second safety net.
+data/
+LocalMail/
+*.db
+*.db-*
